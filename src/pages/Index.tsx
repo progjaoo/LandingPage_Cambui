@@ -32,7 +32,7 @@ const Index = () => {
           <img
             src={logoSitee}
             alt="Logo Rádio"
-            className="w-50 md:w-100"
+            className="w-50 md:w-40"
           />
         </div>
          
@@ -66,7 +66,7 @@ const Index = () => {
       <section className="bg-background py-12 md:py-16 px-4 flex-1">
         <div className="container mx-auto max-w-3xl space-y-6 text-center">
           <p className="text-foreground text-base md:text-lg leading-relaxed">
-            A Rádio 94.7 Maravilha FM é a sua companhia diária, levando até você muito mais do que música: transmitimos fé, esperança e a Palavra de Deus, sempre com uma programação de excelência feita para abençoar e transformar vidas.
+            A Rádio 98.9 Maravilha FM é a sua companhia diária, levando até você muito mais do que música: transmitimos fé, esperança e a Palavra de Deus, sempre com uma programação de excelência feita para abençoar e transformar vidas.
           </p>
 
           <p className="text-foreground text-base md:text-lg leading-relaxed">
@@ -74,7 +74,7 @@ const Index = () => {
           </p>
 
           <p className="text-foreground text-base md:text-lg leading-relaxed">
-            Em João Pinheiro, sintonize 94.7 FM e viva a experiência de ter a Maravilha FM como parte da sua rotina. Porque aqui, cada canção e cada palavra são preparadas especialmente para você!
+            Em Cambuí, sintonize 98.9 FM e viva a experiência de ter a Maravilha FM como parte da sua rotina. Porque aqui, cada canção e cada palavra são preparadas especialmente para você!
           </p>
         </div>
       </section>
@@ -98,11 +98,11 @@ const Index = () => {
             <a
               target="_blank"
               rel="noopener noreferrer"
-              href="https://www.google.com/maps/place/R.+Geraldo+Rios,+80+-+Centro,+Jo%C3%A3o+Pinheiro+-+MG,+38770-000/@-17.7442961,-46.1769804,17z/data=!3m1!4b1!4m10!1m2!2m1!1sRua+Geraldo+Rios,+80+-+Centro!3m6!1s0x94abe2e2ed3273af:0x9754ab51e5fe5895!8m2!3d-17.7443013!4d-46.1721095!15sCh1SdWEgR2VyYWxkbyBSaW9zLCA4MCAtIENlbnRyb5IBEWNvbXBvdW5kX2J1aWxkaW5n4AEA!16s%2Fg%2F11c4qf7_4q?entry=ttu&g_ep=EgoyMDI2MDEwNC4wIKXMDSoASAFQAw%3D%3D"
+              href="https://www.google.com/maps/place/R.+Padre+Caramuru,+657,+Cambu%C3%AD+-+MG,+37600-000/@-22.6146269,-46.0559114,17z/data=!3m1!4b1!4m6!3m5!1s0x94cbf0a765ac858b:0x72750bf8e66a858e!8m2!3d-22.6146269!4d-46.0559114!16s%2Fg%2F11cncl2f4t?entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D"
               className="hover:underline"
             >
               <p className="text-sm md:text-base leading-snug">
-                R. Geraldo Rios, 80 - Centro, João Pinheiro - MG, 38770-000<br />
+                R. Padre Caramuru, 657 - Centro, Cambuí - MG, 37600-000<br />
               </p>
             </a>
 
@@ -119,7 +119,7 @@ const Index = () => {
             </p> */}
 
             <p className="text-xs text-gray-200 mt-2">
-              © {new Date().getFullYear()} Rádio 94.7 Maravilha FM — Todos os direitos reservados.
+              © {new Date().getFullYear()} Rádio 98.9 Maravilha FM — Todos os direitos reservados.
             </p>
           </div>
         </div>
